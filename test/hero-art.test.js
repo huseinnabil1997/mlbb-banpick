@@ -3,8 +3,8 @@ var assert = require("node:assert");
 require("../data/hero-art.js");
 require("../data/hero-icons.js");
 
-test("hero-art punya 133 entri", function () {
-  assert.strictEqual(Object.keys(globalThis.HERO_ART).length, 133);
+test("hero-art punya 134 entri", function () {
+  assert.strictEqual(Object.keys(globalThis.HERO_ART).length, 134);
 });
 
 test("id hero-art sama dengan hero-icons dan berupa URL https", function () {

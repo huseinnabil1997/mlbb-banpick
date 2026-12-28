@@ -1,5 +1,5 @@
 /* Art hero (painting) dari API halaman https://www.mobilelegends.com/hero/detail
-   (api.gms.moontontech.com/api/gms/source/2669606/2756564, field data.painting), diambil 2026-11-17. */
+   (api.gms.moontontech.com/api/gms/source/2669606/2756564, field data.painting), diambil 2026-12-28. */
 (function (root) {
   var HERO_ART = {
   "1": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_f6d3f7f102e1f0fb9dc92b971d1128ec.png",
@@ -134,7 +134,8 @@
   "130": "https://akmweb.youngjoygame.com/web/gms/image/9ea138369ca4a37b4806ac64998df054.webp",
   "131": "https://akmweb.youngjoygame.com/web/gms/image/bc8375c54a43cc02fedcc304033c23bb.webp",
   "132": "https://akmweb.youngjoygame.com/web/gms/image/24c43180662d27aa5b62106b596fa4f7.webp",
-  "133": "https://akmweb.youngjoygame.com/web/gms/image/e2c9c365b95a4de69fa98b2ce9712588.webp"
+  "133": "https://akmweb.youngjoygame.com/web/gms/image/e2c9c365b95a4de69fa98b2ce9712588.webp",
+  "134": "https://akmweb.youngjoygame.com/web/gms/image/6356dd81c426f6d5374d9496add634da.webp"
   };
   root.HERO_ART = HERO_ART;
 })(typeof globalThis !== "undefined" ? globalThis : this);

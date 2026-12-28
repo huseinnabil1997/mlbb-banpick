@@ -2,8 +2,8 @@ var test = require("node:test");
 var assert = require("node:assert");
 require("../data/hero-icons.js");
 
-test("hero-icons punya 133 entri", function () {
-  assert.strictEqual(Object.keys(globalThis.HERO_ICONS).length, 133);
+test("hero-icons punya 134 entri", function () {
+  assert.strictEqual(Object.keys(globalThis.HERO_ICONS).length, 134);
 });
 
 test("setiap ikon berupa URL https", function () {
